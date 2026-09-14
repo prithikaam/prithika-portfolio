@@ -1,3 +1,5 @@
+import { FaBriefcase } from 'react-icons/fa';
+
 const experiences = [
   {
     id: 1,
@@ -35,23 +37,31 @@ const Experience = () => {
 
       <div className="max-w-3xl mx-auto space-y-6">
         {experiences.map((exp) => (
-          <div key={exp.id} className="card p-8 card-hover">
-            <div className="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
-              <div>
-                <h3 className="text-xl font-bold text-text mb-1">{exp.title}</h3>
-                <h4 className="text-lg font-medium text-accent mb-2">{exp.company}</h4>
+          <div key={exp.id} className="card p-6 md:p-8 card-hover">
+            <div className="flex items-start gap-4 md:gap-5">
+              <div className="w-14 h-14 shrink-0 rounded-2xl border border-accent/30 bg-accent/5 text-accent flex items-center justify-center">
+                <FaBriefcase size={25} aria-hidden="true" />
               </div>
-              <span className="text-sm text-text3 md:text-right">{exp.period}</span>
+
+              <div className="min-w-0 flex-1">
+                <div className="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
+                  <div>
+                    <h3 className="text-xl font-bold text-text mb-1">{exp.title}</h3>
+                    <h4 className="text-lg font-medium text-accent mb-2">{exp.company}</h4>
+                  </div>
+                  <span className="text-sm text-text3 md:text-right">{exp.period}</span>
+                </div>
+
+                <ul className="space-y-2 text-text2 text-sm">
+                  {exp.responsibilities.map((resp, i) => (
+                    <li key={i} className="flex items-start gap-2">
+                      <span className="text-accent mt-1">•</span>
+                      <span>{resp}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
-            
-            <ul className="space-y-2 text-text2 text-sm">
-              {exp.responsibilities.map((resp, i) => (
-                <li key={i} className="flex items-start gap-2">
-                  <span className="text-accent mt-1">•</span>
-                  <span>{resp}</span>
-                </li>
-              ))}
-            </ul>
           </div>
         ))}
       </div>

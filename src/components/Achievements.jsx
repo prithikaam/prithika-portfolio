@@ -1,3 +1,5 @@
+import { FaTrophy } from 'react-icons/fa';
+
 const achievements = [
   {
     id: 1,
@@ -33,7 +35,7 @@ const Achievements = () => {
         {achievements.map((achievement) => (
           <div key={achievement.id} className="card p-6 card-hover">
             <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center text-accent mb-4">
-              <span className="text-xl">🏆</span>
+              <FaTrophy size={18} aria-hidden="true" />
             </div>
             <h3 className="text-base font-semibold text-text mb-2">{achievement.title}</h3>
             <p className="text-sm text-text3">{achievement.description}</p>

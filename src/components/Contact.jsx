@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { FaGithub, FaLinkedin, FaEnvelope, FaPhone } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaEnvelope, FaPhone, FaCode } from 'react-icons/fa';
 
 const Contact = () => {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
@@ -84,7 +84,7 @@ const Contact = () => {
           <h3 className="text-2xl font-bold text-text mb-6">Get In Touch</h3>
           
           <div className="flex flex-col gap-6">
-            <a href="mailto:prithikaam@gmail.com" className="flex items-center gap-4 text-text hover:text-accent transition-colors">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=prithikaam@gmail.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-text hover:text-accent transition-colors">
               <div className="w-12 h-12 rounded-lg bg-surface2 border border-border flex items-center justify-center text-accent">
                 <FaEnvelope size={20} />
               </div>
@@ -102,22 +102,31 @@ const Contact = () => {
                 <p className="font-medium">+91 97919 25736</p>
               </div>
             </a>
-            <a href="https://www.linkedin.com/in/prithikaam" target="_blank" rel="noreferrer" className="flex items-center gap-4 text-text hover:text-accent transition-colors">
+            <a href="https://linkedin.com/in/prithika-mariappan" target="_blank" rel="noreferrer" className="flex items-center gap-4 text-text hover:text-accent transition-colors">
               <div className="w-12 h-12 rounded-lg bg-surface2 border border-border flex items-center justify-center text-accent">
                 <FaLinkedin size={20} />
               </div>
               <div>
                 <p className="text-sm text-text3">LinkedIn</p>
-                <p className="font-medium">linkedin.com/in/prithikaam</p>
+                <p className="font-medium">linkedin.com/in/prithika-mariappan</p>
               </div>
             </a>
-            <a href="https://github.com/prithika-mariappan" target="_blank" rel="noreferrer" className="flex items-center gap-4 text-text hover:text-accent transition-colors">
+            <a href="https://github.com/prithikaam" target="_blank" rel="noreferrer" className="flex items-center gap-4 text-text hover:text-accent transition-colors">
               <div className="w-12 h-12 rounded-lg bg-surface2 border border-border flex items-center justify-center text-accent">
                 <FaGithub size={20} />
               </div>
               <div>
                 <p className="text-sm text-text3">GitHub</p>
-                <p className="font-medium">github.com/prithika-mariappan</p>
+                <p className="font-medium">github.com/prithikaam</p>
+              </div>
+            </a>
+            <a href="https://leetcode.com/u/prithikamariappan/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-text hover:text-accent transition-colors">
+              <div className="w-12 h-12 rounded-lg bg-surface2 border border-border flex items-center justify-center text-accent">
+                <FaCode size={20} />
+              </div>
+              <div>
+                <p className="text-sm text-text3">LeetCode</p>
+                <p className="font-medium">leetcode.com/u/prithikamariappan</p>
               </div>
             </a>
           </div>

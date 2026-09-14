@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaCode } from 'react-icons/fa';
 
 const Footer = () => {
   return (
@@ -19,7 +19,7 @@ const Footer = () => {
 
         <div className="flex gap-6 text-xl text-text2">
           <a 
-            href="https://github.com/prithika-mariappan" 
+            href="https://github.com/prithikaam" 
             target="_blank" 
             rel="noreferrer" 
             className="hover:text-text transition-colors"
@@ -28,7 +28,7 @@ const Footer = () => {
             <FaGithub />
           </a>
           <a 
-            href="https://www.linkedin.com/in/prithikaam" 
+            href="https://linkedin.com/in/prithika-mariappan" 
             target="_blank" 
             rel="noreferrer" 
             className="hover:text-text transition-colors"
@@ -37,11 +37,13 @@ const Footer = () => {
             <FaLinkedin />
           </a>
           <a 
-            href="mailto:prithikaam@gmail.com" 
+            href="https://leetcode.com/u/prithikamariappan/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="hover:text-text transition-colors"
-            aria-label="Email"
+            aria-label="LeetCode"
           >
-            <FaEnvelope />
+            <FaCode />
           </a>
         </div>
       </div>

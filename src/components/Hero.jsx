@@ -9,12 +9,12 @@ const Hero = () => {
           Prithika M
         </h1>
         
-        <h2 className="text-xl md:text-2xl lg:text-3xl font-medium text-text2 mb-8">
+        <h2 className="text-lg md:text-xl lg:text-2xl font-medium text-text2 mb-8">
           Full Stack Developer
           <span className="text-accent"> · </span>
           Cloud & DevOps Enthusiast
           <span className="text-accent"> · </span>
-          AI Enthusiast
+          AI Solution Builder
         </h2>
 
         <p className="text-lg md:text-xl text-text2 max-w-3xl mx-auto leading-relaxed mb-12">
@@ -38,7 +38,7 @@ const Hero = () => {
 
         <div className="flex gap-8 text-2xl text-text2">
           <a 
-            href="https://github.com/prithika-mariappan" 
+            href="https://github.com/prithikaam" 
             target="_blank" 
             rel="noreferrer" 
             className="hover:text-text transition-colors"
@@ -47,7 +47,7 @@ const Hero = () => {
             <FaGithub />
           </a>
           <a 
-            href="https://www.linkedin.com/in/prithikaam" 
+            href="https://www.linkedin.com/in/prithika-mariappan" 
             target="_blank" 
             rel="noreferrer" 
             className="hover:text-text transition-colors"
@@ -56,7 +56,9 @@ const Hero = () => {
             <FaLinkedin />
           </a>
           <a 
-            href="mailto:prithikaam@gmail.com" 
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=prithikaam@gmail.com"
+            target="_blank"
+            rel="noreferrer"
             className="hover:text-text transition-colors"
             aria-label="Email"
           >

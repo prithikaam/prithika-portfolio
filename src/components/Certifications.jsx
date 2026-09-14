@@ -26,8 +26,8 @@ const certifications = [
   },
   {
     id: 6,
-    title: "Introduction to Python",
-    issuer: "ByteXL"
+    title: "Gen AI Professional",
+    issuer: "Western State University"
   }
 ];
 
@@ -46,6 +46,17 @@ const Certifications = () => {
             <p className="text-sm text-text3">{cert.issuer}</p>
           </div>
         ))}
+      </div>
+
+      <div className="flex justify-center mt-10">
+        <a
+          href="https://drive.google.com/drive/folders/18GVmv9PefYkZxvRvMh25GmgGRjBo6vTg"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn-primary"
+        >
+          Explore More Certifications
+        </a>
       </div>
     </section>
   );

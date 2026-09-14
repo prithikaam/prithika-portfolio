@@ -19,9 +19,9 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm border-b border-border">
-      <div className="max-w-7xl mx-auto px-6 md:px-8 lg:px-12">
-        <div className="flex justify-between items-center h-16">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm px-8 py-4 md:px-10 lg:px-12">
+      <div className="max-w-7xl mx-auto border border-border rounded-3xl bg-surface/90">
+        <div className="flex justify-between items-center h-16 px-5 md:px-7 lg:px-7">
           <Link to="about" smooth duration={500} className="cursor-pointer flex items-center gap-3">
             <div className="w-10 h-10 rounded-lg bg-accent flex items-center justify-center text-background font-bold text-xl">
               P
@@ -63,7 +63,7 @@ const Navbar = () => {
       </div>
 
       {nav && (
-        <div className="md:hidden bg-background border-b border-border">
+        <div className="md:hidden max-w-7xl mx-auto border-x border-b border-border rounded-b-3xl bg-surface/95">
           <ul className="flex flex-col items-center py-4">
             {links.map(({ id, link, label }) => (
               <li key={id} className="py-3">

@@ -41,11 +41,11 @@ const About = () => {
             </div>
             <div className="flex items-center gap-2">
               <span className="font-medium text-text">Location:</span>
-              <span className="text-text2">Coimbatore, India</span>
+              <span className="text-accent">Coimbatore, India</span>
             </div>
             <div className="flex items-center gap-2">
               <span className="font-medium text-text">GitHub:</span>
-              <a href="https://github.com/prithika-mariappan" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">prithika-mariappan</a>
+              <a href="https://github.com/prithikaam" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">prithika-mariappan</a>
             </div>
           </div>
         </div>
