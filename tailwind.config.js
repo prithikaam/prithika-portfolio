@@ -3,34 +3,31 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
-  darkMode: 'class', // Enable class-based dark mode
+  darkMode: 'class',
   theme: {
     extend: {
       colors: {
-        darkNavy: '#0a0f1c',
-        primary: '#6b21a8', // Purple
-        secondary: '#1d4ed8', // Blue
-        accent: '#8b5cf6', // Violet
+        // Premium dark palette
+        background: '#0a0a0a',
+        surface: '#141414',
+        surface2: '#1a1a1a',
+        border: '#2a2a2a',
+        border2: '#333333',
+        text: '#e5e5e5',
+        text2: '#a3a3a3',
+        text3: '#737373',
+        accent: '#d4a574', // Sophisticated gold/amber
+        accent2: '#c99a6a',
+        accent3: '#be8f60',
       },
-      animation: {
-        'blob': 'blob 7s infinite',
+      fontFamily: {
+        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
       },
-      keyframes: {
-        blob: {
-          '0%': {
-            transform: 'translate(0px, 0px) scale(1)',
-          },
-          '33%': {
-            transform: 'translate(30px, -50px) scale(1.1)',
-          },
-          '66%': {
-            transform: 'translate(-20px, 20px) scale(0.9)',
-          },
-          '100%': {
-            transform: 'translate(0px, 0px) scale(1)',
-          },
-        }
-      }
+      spacing: {
+        '18': '4.5rem',
+        '22': '5.5rem',
+        '128': '32rem',
+      },
     },
   },
   plugins: [],

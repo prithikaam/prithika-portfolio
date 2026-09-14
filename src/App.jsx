@@ -1,6 +1,4 @@
-import { motion, useScroll, useSpring } from 'framer-motion';
 import Navbar from './components/Navbar';
-import BackgroundParticles from './components/BackgroundParticles';
 import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
@@ -8,26 +6,13 @@ import Projects from './components/Projects';
 import Experience from './components/Experience';
 import Education from './components/Education';
 import Certifications from './components/Certifications';
+import Achievements from './components/Achievements';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
 function App() {
-  const { scrollYProgress } = useScroll();
-  const scaleX = useSpring(scrollYProgress, {
-    stiffness: 100,
-    damping: 30,
-    restDelta: 0.001
-  });
-
   return (
-    <div className="relative overflow-x-hidden">
-      {/* Scroll Progress Bar */}
-      <motion.div
-        className="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-secondary transform origin-left z-[101]"
-        style={{ scaleX }}
-      />
-      
-      <BackgroundParticles />
+    <div className="min-h-screen">
       <Navbar />
       
       <main>
@@ -38,6 +23,7 @@ function App() {
         <Experience />
         <Education />
         <Certifications />
+        <Achievements />
         <Contact />
       </main>
       

@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaEnvelope, FaPhone } from 'react-icons/fa';
 
 const Contact = () => {
@@ -72,124 +71,112 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="w-full py-20 bg-slate-50 dark:bg-darkNavy transition-colors duration-300">
-      <div className="max-w-screen-xl mx-auto px-4 md:px-20">
-        <motion.div 
-          initial={{ opacity: 0, y: 50 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="pb-12 text-center"
-        >
-          <p className="text-4xl font-bold inline border-b-4 border-primary text-slate-800 dark:text-white">Contact</p>
-          <p className="py-6 text-slate-600 dark:text-gray-400">Let's build something amazing together</p>
-        </motion.div>
+    <section id="contact" className="section">
+      <div className="section-header text-center">
+        <h2 className="section-title">Let's build something meaningful</h2>
+        <p className="section-subtitle mx-auto">
+          Interested in collaboration, internships, or software development opportunities? Feel free to connect with me.
+        </p>
+      </div>
 
-        <div className="grid md:grid-cols-2 gap-10 mt-8">
-          <motion.div 
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-            className="glass-card p-8 rounded-2xl h-fit"
-          >
-            <h3 className="text-2xl font-bold text-slate-800 dark:text-white mb-6">Get In Touch</h3>
-            <p className="text-slate-600 dark:text-gray-300 mb-8">
-              Whether you have a question, a project idea, or just want to say hi, I'll try my best to get back to you!
-            </p>
+      <div className="grid md:grid-cols-2 gap-12 mt-12">
+        <div className="space-y-6">
+          <h3 className="text-2xl font-bold text-text mb-6">Get In Touch</h3>
+          
+          <div className="flex flex-col gap-6">
+            <a href="mailto:prithikaam@gmail.com" className="flex items-center gap-4 text-text hover:text-accent transition-colors">
+              <div className="w-12 h-12 rounded-lg bg-surface2 border border-border flex items-center justify-center text-accent">
+                <FaEnvelope size={20} />
+              </div>
+              <div>
+                <p className="text-sm text-text3">Email</p>
+                <p className="font-medium">prithikaam@gmail.com</p>
+              </div>
+            </a>
+            <a href="tel:9791925736" className="flex items-center gap-4 text-text hover:text-accent transition-colors">
+              <div className="w-12 h-12 rounded-lg bg-surface2 border border-border flex items-center justify-center text-accent">
+                <FaPhone size={20} />
+              </div>
+              <div>
+                <p className="text-sm text-text3">Phone</p>
+                <p className="font-medium">+91 97919 25736</p>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/prithikaam" target="_blank" rel="noreferrer" className="flex items-center gap-4 text-text hover:text-accent transition-colors">
+              <div className="w-12 h-12 rounded-lg bg-surface2 border border-border flex items-center justify-center text-accent">
+                <FaLinkedin size={20} />
+              </div>
+              <div>
+                <p className="text-sm text-text3">LinkedIn</p>
+                <p className="font-medium">linkedin.com/in/prithikaam</p>
+              </div>
+            </a>
+            <a href="https://github.com/prithika-mariappan" target="_blank" rel="noreferrer" className="flex items-center gap-4 text-text hover:text-accent transition-colors">
+              <div className="w-12 h-12 rounded-lg bg-surface2 border border-border flex items-center justify-center text-accent">
+                <FaGithub size={20} />
+              </div>
+              <div>
+                <p className="text-sm text-text3">GitHub</p>
+                <p className="font-medium">github.com/prithika-mariappan</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <form onSubmit={handleSubmit} className="card p-8 flex flex-col gap-6">
+            <h3 className="text-xl font-bold text-text mb-2">Send a Message</h3>
             
-            <div className="flex flex-col gap-6">
-              <a href="mailto:prithikaam@gmail.com" className="flex items-center gap-4 text-slate-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors group">
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
-                  <FaEnvelope size={20} />
-                </div>
-                <span className="font-medium text-lg">prithikaam@gmail.com</span>
-              </a>
-              <a href="tel:9791925736" className="flex items-center gap-4 text-slate-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors group">
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
-                  <FaPhone size={20} />
-                </div>
-                <span className="font-medium text-lg">+91 97919 25736</span>
-              </a>
-              <a href="https://www.linkedin.com/in/prithika-mariappan" target="_blank" rel="noreferrer" className="flex items-center gap-4 text-slate-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors group">
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
-                  <FaLinkedin size={20} />
-                </div>
-                <span className="font-medium text-lg">LinkedIn</span>
-              </a>
-              <a href="https://github.com/prithikaam" target="_blank" rel="noreferrer" className="flex items-center gap-4 text-slate-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors group">
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
-                  <FaGithub size={20} />
-                </div>
-                <span className="font-medium text-lg">GitHub</span>
-              </a>
+            <div className="flex flex-col">
+              <input 
+                type="text" 
+                name="name" 
+                placeholder="Your Name" 
+                value={formData.name}
+                onChange={handleChange}
+                className={`p-3 bg-background border-2 ${errors.name ? 'border-red-500' : 'border-border'} rounded-lg text-text focus:outline-none focus:border-accent transition-colors`}
+              />
+              {errors.name && <span className="text-red-500 text-sm mt-1">{errors.name}</span>}
             </div>
-          </motion.div>
 
-          <motion.div
-            initial={{ opacity: 0, x: 50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-          >
-            <form onSubmit={handleSubmit} className="glass-card p-8 rounded-2xl flex flex-col gap-6">
-              <h3 className="text-2xl font-bold text-slate-800 dark:text-white mb-2">Send a Message</h3>
-              
-              <div className="flex flex-col">
-                <input 
-                  type="text" 
-                  name="name" 
-                  placeholder="Your Name" 
-                  value={formData.name}
-                  onChange={handleChange}
-                  className={`p-3 bg-transparent border-2 ${errors.name ? 'border-red-500' : 'border-slate-300 dark:border-slate-700'} rounded-lg text-slate-800 dark:text-white focus:outline-none focus:border-primary transition-colors`}
-                />
-                {errors.name && <span className="text-red-500 text-sm mt-1">{errors.name}</span>}
+            <div className="flex flex-col">
+              <input 
+                type="email" 
+                name="email" 
+                placeholder="Your Email" 
+                value={formData.email}
+                onChange={handleChange}
+                className={`p-3 bg-background border-2 ${errors.email ? 'border-red-500' : 'border-border'} rounded-lg text-text focus:outline-none focus:border-accent transition-colors`}
+              />
+              {errors.email && <span className="text-red-500 text-sm mt-1">{errors.email}</span>}
+            </div>
+
+            <div className="flex flex-col">
+              <textarea 
+                name="message" 
+                rows="5" 
+                placeholder="Your Message" 
+                value={formData.message}
+                onChange={handleChange}
+                className={`p-3 bg-background border-2 ${errors.message ? 'border-red-500' : 'border-border'} rounded-lg text-text focus:outline-none focus:border-accent transition-colors resize-none`}
+              ></textarea>
+              {errors.message && <span className="text-red-500 text-sm mt-1">{errors.message}</span>}
+            </div>
+
+            <button 
+              type="submit" 
+              disabled={isSubmitting}
+              className={`btn-primary ${isSubmitting ? 'opacity-70 cursor-not-allowed' : ''}`}
+            >
+              {isSubmitting ? 'Sending...' : 'Send Message'}
+            </button>
+
+            {isSubmitted && (
+              <div className={`font-medium text-center mt-2 ${submitMessage.includes('error') || submitMessage.includes('wrong') ? 'text-red-500' : 'text-green-500'}`}>
+                {submitMessage}
               </div>
-
-              <div className="flex flex-col">
-                <input 
-                  type="email" 
-                  name="email" 
-                  placeholder="Your Email" 
-                  value={formData.email}
-                  onChange={handleChange}
-                  className={`p-3 bg-transparent border-2 ${errors.email ? 'border-red-500' : 'border-slate-300 dark:border-slate-700'} rounded-lg text-slate-800 dark:text-white focus:outline-none focus:border-primary transition-colors`}
-                />
-                {errors.email && <span className="text-red-500 text-sm mt-1">{errors.email}</span>}
-              </div>
-
-              <div className="flex flex-col">
-                <textarea 
-                  name="message" 
-                  rows="5" 
-                  placeholder="Your Message" 
-                  value={formData.message}
-                  onChange={handleChange}
-                  className={`p-3 bg-transparent border-2 ${errors.message ? 'border-red-500' : 'border-slate-300 dark:border-slate-700'} rounded-lg text-slate-800 dark:text-white focus:outline-none focus:border-primary transition-colors resize-none`}
-                ></textarea>
-                {errors.message && <span className="text-red-500 text-sm mt-1">{errors.message}</span>}
-              </div>
-
-              <button 
-                type="submit" 
-                disabled={isSubmitting}
-                className={`w-full py-3 bg-gradient-to-r from-primary to-secondary text-white font-bold rounded-lg shadow-lg hover:shadow-primary/50 transition-all duration-300 ${isSubmitting ? 'opacity-70 cursor-not-allowed' : 'hover:scale-[1.02]'}`}
-              >
-                {isSubmitting ? 'Sending...' : "Let's Talk"}
-              </button>
-
-              {isSubmitted && (
-                <motion.div 
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  className={`font-medium text-center mt-2 ${submitMessage.includes('error') || submitMessage.includes('wrong') ? 'text-red-500' : 'text-green-500'}`}
-                >
-                  {submitMessage}
-                </motion.div>
-              )}
-            </form>
-          </motion.div>
+            )}
+          </form>
         </div>
       </div>
     </section>
