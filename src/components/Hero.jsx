@@ -28,8 +28,7 @@ const Hero = () => {
           
           <a 
             href="/resume.pdf" 
-            target="_blank" 
-            rel="noopener noreferrer" 
+            download="Prithika-Resume.pdf"
             className="btn-secondary flex items-center gap-2"
           >
             <FaDownload size={16} /> Download Resume
